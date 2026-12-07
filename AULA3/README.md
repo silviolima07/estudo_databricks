@@ -1,51 +1,30 @@
 # Aula 03 — Apache Spark e PySpark
 
-Terceira aula da trilha de seis aulas de estudo aplicado de Databricks. Continuidade do laboratório de exames fictícios das aulas anteriores. Não representa dados ou sistemas internos de qualquer empresa.
-
-## Objetivos
-- Entender Spark, PySpark, DataFrame, partições, execução distribuída e lazy evaluation.
-- Ler a tabela Delta `aula02_exames` (colunas `unidade`, `exames`).
-- Reproduzir agregações SQL com PySpark, criar indicadores com join e interpretar o plano de execução.
+Terceira aula da trilha de estudo aplicado de Databricks. Continuidade do laboratório de exames fictícios. Nenhum dado representa pacientes ou sistemas reais de empresas.
 
 ## Materiais
-- `Databricks_Aula_03.pptx`: slides com notas de apresentação e referências.
-- `Databricks_Aula_03_Lab.py`: notebook no formato Databricks source, importável no workspace.
+- [Slides com notas](Databricks_Aula_03.pptx)
+- [Notebook no formato Databricks source](Databricks_Aula_03_Lab.py)
+- [Relatório completo da prática e revisão técnica](Relatorio_Aula_03_Databricks.md)
 
-## Como executar
-1. Abra o Databricks e importe o arquivo Python como notebook (ou copie as células para um notebook Python).
-2. Selecione a computação disponível e o catálogo/esquema da aula 02. Ajuste `TABELA` se necessário.
-3. Execute as células em ordem. Se a tabela não existir, o notebook usa dados fictícios em memória.
-4. Resolva o desafio final e registre as saídas reais. Nenhuma célula altera a tabela da aula 02.
+## Prática de 07/12/2026
 
-## Resultados de referência (não executados)
-Com as quatro linhas do exemplo após dois INSERTs de 30 no Norte:
+Seis laboratórios e desafio prático concluídos, com revisão oral das seis perguntas técnicas. Resultados informados pelo aluno durante a sessão:
 
 | Unidade | Total | Meta fictícia | Saldo |
-| --- | ---: | ---: | ---: |
+|---|---:|---:|---:|
 | Norte | 180 | 160 | +20 |
 | Sul | 80 | 100 | -20 |
 
-Total de registros: 4. Soma geral: 260. Se a tabela original mudou, os valores serão diferentes.
+Antes do teste adicional: quatro registros, 260 exames, tabela Delta na versão 2. Após a inserção de Leste com 100 exames, a versão 3 foi confirmada no histórico. Cinco registros e 360 exames são os totais esperados após essa inserção; não foram recontados na conversa. A comparação com `EXCEPT ALL` foi discutida, mas sua saída não foi confirmada explicitamente.
 
-## Perguntas para entrevista
-1. Qual a diferença entre Spark, PySpark e Delta Lake?
-2. O que é um DataFrame?
-3. O que são partições e shuffle?
-4. O que é lazy evaluation?
-5. Por que count e sum têm resultados diferentes?
-6. Quando escolher Spark em vez de Pandas?
+## Reprodução
+Importe o script Python em um notebook Databricks e execute suas células em ordem. Se a tabela não existir, o script utiliza dados fictícios alternativos. Para reproduzir exatamente os resultados anteriores à inserção de Leste, consulte a versão 2 enquanto disponível ou recrie os dados em uma tabela de teste independente. Não repita inserções na tabela original por engano. O script original não grava na tabela; a inserção adicional foi feita separadamente durante a aula.
 
-## Registro da prática (preencher após a aula)
-- Data de execução:
-- Origem efetivamente usada:
-- Resultados observados:
-- Dúvidas e esclarecimentos:
-- Respostas revisadas:
-- Evidências (notebook exportado ou capturas sem dados sensíveis):
+## Próximo módulo
+Arquitetura Medalhão: Bronze, Silver e Gold.
 
 ## Referências
-- [Databricks — PySpark basics](https://docs.databricks.com/aws/en/pyspark/basics)
-- [Databricks — Tutorial de DataFrames](https://docs.databricks.com/aws/en/getting-started/dataframes)
+- [PySpark basics](https://docs.databricks.com/aws/en/pyspark/basics)
+- [DataFrames](https://docs.databricks.com/aws/en/getting-started/dataframes)
 - [Apache Spark — DataFrame quickstart](https://spark.apache.org/docs/latest/api/python/getting_started/quickstart_df.html)
-
-**Status:** material preparado; execução no workspace do aluno e avaliação oral pendentes.
