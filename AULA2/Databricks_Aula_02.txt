@@ -1,0 +1,8 @@
+| Slide | O que apresentar |
+|---|---|
+| **1. Da primeira consulta à tabela** | Retome o exemplo das unidades Norte e Sul. Apresente o objetivo de salvar os dados e reutilizá-los em outra sessão. |
+| **2. Data Warehouse, Data Lake e Lakehouse** | Use o mesmo exemplo para apresentar os três conceitos. O warehouse atende consultas analíticas sobre dados estruturados. O lake armazena arquivos em diversos formatos. O lakehouse combina o armazenamento do lake com recursos de gerenciamento e consulta de tabelas. |
+| **3. Onde entra o Delta Lake?** | Mostre como uma tabela Delta mantém um histórico de alterações. Apresente o Unity Catalog como o lugar onde você encontra a tabela e gerencia o acesso a ela. |
+| **4. Lab — Salvar e consultar** | Reaproveite o DataFrame da Aula 01, salve-o como tabela Delta em um esquema seu e rode uma consulta com `GROUP BY` e `SUM`. |
+| **5. Lab — Conferir o que mudou** | Inclua uma nova linha com **30 exames para a unidade Norte**. Compare **120 antes** e **150 depois**. Use `DESCRIBE HISTORY` para localizar a alteração e consulte a versão anterior da tabela. |
+| **6. Revisão para entrevista** | Responda em voz alta: “Onde salvei os dados, como consultei o total e como conferi o valor anterior?” |
