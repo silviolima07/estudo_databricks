@@ -9,7 +9,7 @@ Portfólio de estudo prático de engenharia e ciência de dados com Databricks, 
 | 01 | Fundamentos: workspace, notebook, compute e DataFrame | [Pasta](AULA1/) · [Resumo, laboratório e revisão](AULA1/README.md) · [Slides](AULA1/Databricks_Aula_01.pptx) |
 | 02 | Lakehouse, Delta Lake, SQL e Time Travel | [Pasta](AULA2/) · [Slides](AULA2/Databricks_Aula_02.pptx) · [Relatório](AULA2/Databricks_Aula_02.docx) · [Laboratório SQL](AULA2/Laboratorio_SQL.md) |
 | 03 | Spark, PySpark, agregações, joins, partições, shuffle e lazy evaluation | [Pasta](AULA3/) · [Guia](AULA3/README.md) · [Slides](AULA3/Databricks_Aula_03.pptx) · [Notebook](AULA3/Databricks_Aula_03_Lab.py) · [Relatório completo](AULA3/Relatorio_Aula_03_Databricks.md) |
-| 04 | Arquitetura Medalhão (Bronze, Silver e Gold) | [Guia e materiais](AULA4/README.md) · [Slides](AULA4/Databricks_Aula_04.pptx) · [Notebook](AULA4/Databricks_Aula_04_Lab.py) — prática pendente |
+| 04 | Arquitetura Medalhão (Bronze, Silver e Gold) | [Guia e materiais](AULA4/README.md) · [Slides](AULA4/Databricks_Aula_04.pptx) · [Notebook](AULA4/Databricks_Aula_04_Lab.py) · [Relatório completo](AULA4/Relatorio_Aula_04_Databricks.md) — prática concluída |
 
 ## Evidências de aprendizagem
 
@@ -20,6 +20,8 @@ Portfólio de estudo prático de engenharia e ciência de dados com Databricks, 
 - Revisão oral de conceitos e critérios de escolha entre Spark e Pandas: volume e memória, complexidade, escalabilidade e conhecimento da equipe.
 
 Na prática de 07/12/2026, a Aula 03 validou quatro registros e 260 exames, a unidade Sul abaixo da meta em 20 exames e a mudança da versão Delta 2 para 3 após uma inserção. Consulte o relatório para detalhes e distinção entre saídas observadas e esperadas.
+
+Na prática de 10/12/2026, a Aula 04 confirmou 10 registros Bronze, 4 rejeitados, 1 duplicata excedente, 5 lotes Silver e 3 unidades Gold, com 360 exames reconciliados. Foram discutidas seis questões de entrevista e a correção de uma coluna ausente na cópia executada. Consulte o relatório da Aula 04 para detalhes.
 
 ## Como utilizar o material
 
