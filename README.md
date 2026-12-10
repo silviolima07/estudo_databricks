@@ -10,6 +10,7 @@ Portfólio de estudo prático de engenharia e ciência de dados com Databricks, 
 | 02 | Lakehouse, Delta Lake, SQL e Time Travel | [Pasta](AULA2/) · [Slides](AULA2/Databricks_Aula_02.pptx) · [Relatório](AULA2/Databricks_Aula_02.docx) · [Laboratório SQL](AULA2/Laboratorio_SQL.md) |
 | 03 | Spark, PySpark, agregações, joins, partições, shuffle e lazy evaluation | [Pasta](AULA3/) · [Guia](AULA3/README.md) · [Slides](AULA3/Databricks_Aula_03.pptx) · [Notebook](AULA3/Databricks_Aula_03_Lab.py) · [Relatório completo](AULA3/Relatorio_Aula_03_Databricks.md) |
 | 04 | Arquitetura Medalhão (Bronze, Silver e Gold) | [Guia e materiais](AULA4/README.md) · [Slides](AULA4/Databricks_Aula_04.pptx) · [Notebook](AULA4/Databricks_Aula_04_Lab.py) · [Relatório completo](AULA4/Relatorio_Aula_04_Databricks.md) — prática concluída |
+| 05 | Pipelines, ETL/ELT, ingestão incremental e orquestração | [Guia e materiais](AULA5/README.md) · [Slides](AULA5/Databricks_Aula_05.pptx) — prática pendente |
 
 ## Evidências de aprendizagem
 
