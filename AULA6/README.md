@@ -1,6 +1,6 @@
 # Aula 06 — Unity Catalog, governança de dados e entrevista técnica
 
-**Status:** 16 slides e entrevista concluídos em 12/12/2026; Labs 1–6 executados conforme relato; validação final e laboratório complementar pendentes. Consulte o [relatório completo](Relatorio_Aula_06_Databricks.md).
+**Status:** Aula concluída em 12/12/2026: 16 slides, oito perguntas de entrevista, Labs 1–7 e laboratório complementar executados conforme relato do aluno. Consulte o [relatório completo](Relatorio_Aula_06_Databricks.md).
 **Pré-requisitos:** aulas 01–05. Continuação do cenário fictício da rede de laboratórios.
 
 ## Materiais
@@ -31,10 +31,10 @@ Importe o arquivo .py como notebook e execute célula por célula no Databricks 
 | 6 | Linhagem e histórico | Tabela → view; histórico Delta |
 | 7 | Validação e entrevista | Reconciliação e respostas orais |
 
-A view de exemplo omite identificadores de lotes e custos. Isso não constitui isolamento efetivo se o consumidor também tiver acesso à tabela base. Na Free Edition, disponibilidade de funções e cotas podem variar; a inspeção de permissões e linhagem depende do acesso existente. Não se deve conceder privilégios reais a grupos fictícios. Um teste efetivo de autorização requer outro principal autorizado e configuração apropriada. Os Labs 1–6 foram executados pelo aluno; a execução da validação final ainda não foi confirmada. Consulte o relatório para resultados, erros e correções relatados.
+A view de exemplo omite identificadores de lotes e custos. Isso não constitui isolamento efetivo se o consumidor também tiver acesso à tabela base. Na Free Edition, disponibilidade de funções e cotas podem variar; a inspeção de permissões e linhagem depende do acesso existente. Não se deve conceder privilégios reais a grupos fictícios. Um teste efetivo de autorização requer outro principal autorizado e configuração apropriada. Os Labs 1–7 foram executados pelo aluno, com confirmação da validação final: 5 lotes, 3 unidades e 365 exames. Consulte o relatório para resultados, erros e correções relatados.
 
 ## Laboratório complementar — descoberta de arquivos e registro de tabelas
-Oito etapas didáticas em um notebook separado: criar volume de prática; gerar quatro CSVs fictícios; listar os diretórios; verificar tabelas antes da leitura; inferir os esquemas por grupo; comprovar que a leitura não registra tabelas; gravar automaticamente uma tabela Delta por diretório; reconciliar resultados. São dois grupos (exames e unidades), cada um com dois CSVs. Esperado: duas tabelas com quatro e três linhas, respectivamente; total de 365 exames. A execução usa identificadores exclusivos, sem sobrescrever tabelas anteriores. Requer permissão para criar volume e tabelas no esquema de prática. Não executado no workspace.
+Oito etapas didáticas em um notebook separado: criar volume de prática; gerar quatro CSVs fictícios; listar os diretórios; verificar tabelas antes da leitura; inferir os esquemas por grupo; comprovar que a leitura não registra tabelas; gravar automaticamente uma tabela Delta por diretório; reconciliar resultados. São dois grupos (exames e unidades), cada um com dois CSVs. Esperado: duas tabelas com quatro e três linhas, respectivamente; total de 365 exames. A execução usa identificadores exclusivos, sem sobrescrever tabelas anteriores. Requer permissão para criar volume e tabelas no esquema de prática. Executado com sucesso no workspace pelo aluno em 12/12/2026, conforme seu relato; saídas individuais não coletadas diretamente.
  
 O Glue Crawler pode registrar tabelas externas existentes, sem regravar seus dados; o agrupamento depende da configuração e dos esquemas. Auto Loader pode descobrir arquivos novos e inferir/escalar esquemas dentro de fluxos configurados; não equivale a um crawler de múltiplos datasets arbitrários. O notebook usa Spark batch, não Auto Loader, e demonstra registro ao gravar Delta, não uma equivalência completa com o Crawler.
 
@@ -56,4 +56,4 @@ O Glue Crawler pode registrar tabelas externas existentes, sem regravar seus dad
 - [Linhagem](https://docs.databricks.com/aws/pt/data-governance/unity-catalog/data-lineage)
 - [Limitações da Free Edition](https://docs.databricks.com/aws/en/getting-started/free-edition-limitations)
 
-O [relatório de perguntas, respostas e resultados observados](Relatorio_Aula_06_Databricks.md) foi publicado e poderá ser complementado após as etapas pendentes.
+O [relatório de perguntas, respostas e resultados observados](Relatorio_Aula_06_Databricks.md) foi atualizado com a conclusão dos laboratórios.
