@@ -13,9 +13,10 @@ Nota: um pipeline bem executado não garante acesso adequado.
 Nota: qualidade dos dados e autorização são controles distintos.
 
 ## 03 — O papel do Unity Catalog
-- Camada de governança para dados e outros ativos registrados.
-- Metadados, permissões, descoberta e linhagem.
-Nota: Spark processa, Delta fornece formato e transações; Unity Catalog governa.
+- Unity Catalog: catálogo de metadados e governança dos ativos registrados.
+- Glue Crawler: descobre e cataloga estruturas existentes no S3.
+Nota: Spark/Auto Loader lê arquivos; criar ou registrar a tabela alimenta o catálogo.
+Comparação complementar: Unity Catalog aproxima-se do Glue Data Catalog + Lake Formation. O Crawler agrupa arquivos conforme caminhos, compatibilidade dos esquemas e configuração, sem copiar os dados. Auto Loader descobre arquivos e pode inferir/evoluir o esquema de um fluxo; não cria automaticamente uma tabela por estrutura arbitrária encontrada. O laboratório extra implementa uma estratégia explícita por diretório, não um crawler genérico.
 
 ## 04 — Hierarquia
 - Metastore → catálogo → esquema → objeto.
@@ -82,6 +83,8 @@ Nota: histórico Delta não registra todas as leituras.
 - Criar tabela fictícia e view agregada.
 - Inspecionar metadados, privilégios e histórico.
 - Validar 5 lotes, 3 unidades, 365 exames.
+Nota: Extra: ler CSVs de dois grupos; conferir o catálogo antes e depois de gravar.
+- [Notebook complementar: descoberta e registro](Databricks_Aula_06_Lab_Extra.py).
 
 ## 15 — Governança em produção
 - Identidade de execução do Job; separar autoria e execução.

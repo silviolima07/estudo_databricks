@@ -8,6 +8,8 @@
 - [Roteiro de 16 slides com notas](Slides_Aula_06.md)
 - [Notebook importável no Databricks](Databricks_Aula_06_Lab.py)
 
+- [Notebook complementar — comparação com Glue Crawler](Databricks_Aula_06_Lab_Extra.py)
+
 ## Objetivos
 - Entender metastore, catálogo, esquema, tabela, view e volume.
 - Distinguir governança (acesso, propriedade, descoberta, linhagem e auditoria) de armazenamento e processamento.
@@ -29,6 +31,15 @@ Importe o arquivo .py como notebook e execute célula por célula no Databricks 
 | 7 | Validação e entrevista | Reconciliação e respostas orais |
 
 A view de exemplo omite identificadores de lotes e custos. Isso não constitui isolamento efetivo se o consumidor também tiver acesso à tabela base. Na Free Edition, disponibilidade de funções e cotas podem variar; a inspeção de permissões e linhagem depende do acesso existente. Não se deve conceder privilégios reais a grupos fictícios. Um teste efetivo de autorização requer outro principal autorizado e configuração apropriada. O notebook não foi executado no workspace: registre resultados, erros e correções durante a aula.
+
+## Laboratório complementar — descoberta de arquivos e registro de tabelas
+Oito etapas didáticas em um notebook separado: criar volume de prática; gerar quatro CSVs fictícios; listar os diretórios; verificar tabelas antes da leitura; inferir os esquemas por grupo; comprovar que a leitura não registra tabelas; gravar automaticamente uma tabela Delta por diretório; reconciliar resultados. São dois grupos (exames e unidades), cada um com dois CSVs. Esperado: duas tabelas com quatro e três linhas, respectivamente; total de 365 exames. A execução usa identificadores exclusivos, sem sobrescrever tabelas anteriores. Requer permissão para criar volume e tabelas no esquema de prática. Não executado no workspace.
+ 
+O Glue Crawler pode registrar tabelas externas existentes, sem regravar seus dados; o agrupamento depende da configuração e dos esquemas. Auto Loader pode descobrir arquivos novos e inferir/escalar esquemas dentro de fluxos configurados; não equivale a um crawler de múltiplos datasets arbitrários. O notebook usa Spark batch, não Auto Loader, e demonstra registro ao gravar Delta, não uma equivalência completa com o Crawler.
+
+- [AWS Glue — crawlers e catálogo](https://docs.aws.amazon.com/glue/latest/dg/add-crawler.html)
+- [Databricks — inferência de esquema no Auto Loader](https://docs.databricks.com/aws/en/ingestion/cloud-object-storage/auto-loader/schema)
+- [Databricks — Auto Loader e Unity Catalog](https://docs.databricks.com/aws/en/ingestion/cloud-object-storage/auto-loader/unity-catalog)
 
 ## Critérios de conclusão
 - Explicar o nome de três níveis e distinguir tabela gerenciada de externa.
