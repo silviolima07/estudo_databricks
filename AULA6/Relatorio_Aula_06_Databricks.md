@@ -2,7 +2,7 @@
 
 **Data:** 12/12/2026  
 **Ambiente:** Databricks Free Edition, catálogo Unity Catalog, dados fictícios de uma rede de laboratórios.  
-**Situação:** discussão dos 16 slides e simulação oral de entrevista concluídas. Labs 1–6 executados conforme relato do aluno; validação final do Lab 7 e laboratório complementar ainda sem confirmação de execução.
+**Situação:** discussão dos 16 slides e simulação oral de entrevista concluídas. Labs 1–7 e laboratório complementar concluídos em 12/12/2026, conforme relato do aluno.
 
 Este relatório consolida a discussão, exemplos, dúvidas, correções conceituais e resultados relatados pelo aluno. Não constitui transcrição literal nem comprovação independente dos logs do workspace. Os exemplos de produção são propostas, não experiência corporativa declarada.
 
@@ -143,7 +143,7 @@ Criada `aula06_indicadores` com GROUP BY unidade, COUNT(*) e SUM(exames). O alun
 | Leste | 1 | 100 |
 | Total | 5 | 365 |
 
-Os totais são reconciliáveis a partir dos dados de entrada; a execução do assert final do Lab 7 ainda não foi confirmada.
+Os totais foram reconciliados na validação final do Lab 7, conforme confirmação do aluno.
 
 ### Lab 5 — Inspeção de privilégios
 
@@ -157,7 +157,7 @@ DESCRIBE HISTORY mostrou versão 0, timestamp, identidade e operação CREATE TA
 
 ### Lab 7 — Validação final e entrevista
 
-A revisão oral de oito perguntas foi concluída. Falta confirmar a execução da célula final de validação, que compara a tabela base, as colunas e as três linhas da view, e verifica 5 lotes e 365 exames.
+A revisão oral de oito perguntas foi concluída. O aluno confirmou a execução da célula final e a mensagem “Validação OK: 5 lotes, 3 unidades, 365 exames”.
 
 ### Laboratório complementar — descoberta e registro de arquivos
 
@@ -172,7 +172,7 @@ Notebook separado: [Databricks_Aula_06_Lab_Extra.py](Databricks_Aula_06_Lab_Extr
 7. Gravar uma tabela Delta por diretório, com nomes exclusivos.
 8. Validar duas tabelas, quatro registros de exames, três unidades e 365 exames.
 
-Ainda não houve confirmação de execução. O exercício não usa Auto Loader, não implementa crawler genérico e grava novos dados Delta, diferentemente de registrar metadados sobre arquivos originais sem regravá-los. Requer permissões de criação de volume e tabela; disponibilidade e cotas da Free Edition podem limitar a prática.
+Em 12/12/2026, o aluno confirmou a execução do laboratório complementar, sem problemas relatados. As saídas individuais não foram coletadas diretamente; os números acima são os critérios esperados do roteiro. O exercício não usa Auto Loader, não implementa crawler genérico e grava novos dados Delta, diferentemente de registrar metadados sobre arquivos originais sem regravá-los. Requer permissões de criação de volume e tabela; disponibilidade e cotas da Free Edition podem limitar a prática.
 
 ## 10. Governança em produção (slide 15)
 
@@ -270,8 +270,8 @@ Exemplo: Job às 3h. Falha técnica na Silver gera alerta; logs mostram causa; l
 - [x] Discussão dos 16 slides.
 - [x] Inspeção prática de contexto, tabela, metadados, view, privilégios visíveis, histórico Delta e linhagem (Labs 1–6, conforme relato).
 - [x] Simulação oral de oito perguntas, com correções e novas tentativas quando necessário.
-- [ ] Confirmar execução da validação final (Lab 7).
-- [ ] Executar e documentar resultados do laboratório complementar de descoberta e registro de CSVs.
+- [x] Validação final (Lab 7): 5 lotes, 3 unidades e 365 exames, conforme relato.
+- [x] Laboratório complementar de descoberta e registro de CSVs executado com sucesso, conforme relato.
 - [ ] Testes com identidades distintas, auditoria efetiva e configuração de Service Principal em ambiente adequado, caso sejam desejados futuramente; não exigidos para a revisão teórica.
 
 Pontos fortes: relacionamento com experiência AWS, interpretação do fluxo Bronze/Silver/Gold, capacidade de investigar logs e discutir estratégias de reprocessamento e processamento distribuído. Pontos a consolidar: tabela gerenciada versus externa, permissões versus auditoria, identidade de execução e alertas.
