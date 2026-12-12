@@ -10,8 +10,8 @@ Portfólio de estudo prático de engenharia e ciência de dados com Databricks, 
 | 02 | Lakehouse, Delta Lake, SQL e Time Travel | [Pasta](AULA2/) · [Slides](AULA2/Databricks_Aula_02.pptx) · [Relatório](AULA2/Databricks_Aula_02.docx) · [Laboratório SQL](AULA2/Laboratorio_SQL.md) |
 | 03 | Spark, PySpark, agregações, joins, partições, shuffle e lazy evaluation | [Pasta](AULA3/) · [Guia](AULA3/README.md) · [Slides](AULA3/Databricks_Aula_03.pptx) · [Notebook](AULA3/Databricks_Aula_03_Lab.py) · [Relatório completo](AULA3/Relatorio_Aula_03_Databricks.md) |
 | 04 | Arquitetura Medalhão (Bronze, Silver e Gold) | [Guia e materiais](AULA4/README.md) · [Slides](AULA4/Databricks_Aula_04.pptx) · [Notebook](AULA4/Databricks_Aula_04_Lab.py) · [Relatório completo](AULA4/Relatorio_Aula_04_Databricks.md) — prática concluída |
-| 05 | Pipelines, ETL/ELT, ingestão incremental e orquestração | [Guia e materiais](AULA5/README.md) · [Slides](AULA5/Databricks_Aula_05.pptx) — prática pendente |
-| 06 | Continuação da trilha fundamental | Planejada; materiais ainda pendentes |
+| 05 | Pipelines, ETL/ELT, ingestão incremental e orquestração | [Guia e materiais](AULA5/README.md) · [Slides](AULA5/Databricks_Aula_05.pptx) · [Relatório completo](AULA5/Relatorio_Aula_05_Databricks.md) — prática concluída |
+| 06 | Unity Catalog, governança de dados e simulação de entrevista técnica | [Guia](AULA6/README.md) · [Roteiro de slides](AULA6/Slides_Aula_06.md) · [Notebook](AULA6/Databricks_Aula_06_Lab.py) — prática pendente |
 | 07 | Experimentação e testes A/B com Databricks | [Guia](AULA7/README.md) · [Roteiro de slides](AULA7/Slides_Aula_07.md) · [Notebook](AULA7/Databricks_Aula_07_Lab.py) — prática pendente |
 
 ## Evidências de aprendizagem
