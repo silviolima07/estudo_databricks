@@ -1,6 +1,6 @@
 # Aula 05 — Pipelines e ETL no Databricks
 
-**Status: material preparado; prática pendente.** Continuação da Aula 04, com dados fictícios e tabelas independentes.
+**Status: prática concluída em 11/12/2026.** Consulte o [relatório completo](Relatorio_Aula_05_Databricks.md) para os resultados relatados durante a execução manual e orquestrada. Continuação da Aula 04, com dados fictícios e tabelas independentes.
 
 ## Materiais
 
@@ -25,7 +25,7 @@ Distinguir ETL e ELT, carga completa e incremental, eventos de ingestão e chave
 6. Repita o passo 5 sem executar 00. Confirme que a Bronze não recebe novos eventos e os indicadores não mudam.
 7. Se disponível, crie um Lakeflow Job com três tarefas notebook e dependências 01 → 02 → 03. Configure o parâmetro de tarefa `batch` em 01 e 03. Pode usar o mesmo parâmetro de Job encaminhado a ambas, se a interface oferecer essa opção. Execute sequencialmente, sem concorrência. Na Free Edition, os recursos serverless estão sujeitos a cotas. Se não for possível criar o Job, a execução manual é suficiente para a prática.
 
-## Resultados esperados (ainda não observados)
+## Resultados esperados e validados durante a prática
 
 | Execução | Bronze | Rejeitados | Silver | Unidades Gold | Exames |
 |---|---:|---:|---:|---:|---:|
@@ -35,7 +35,7 @@ Distinguir ETL e ELT, carga completa e incremental, eventos de ingestão e chave
 
 Após lote 2: Norte 185 (3 lotes), Sul 80 (1), Leste 100 (1). E001 é corrigido de 120 para 125; E006 é rejeitado por quantidade negativa; o evento repetido de E005 é deduplicado antes da ingestão. Um evento válido de versão anterior é superado, mas continua na Bronze. A Silver mantém a última versão válida. As contagens esperadas dependem da sequência acima.
 
-A Bronze é incremental; a Silver e Gold são reconstruídas integralmente. O exercício não implementa CDC, streaming, incrementalidade ponta a ponta, transação atômica entre tabelas ou controle de concorrência. As consultas e scripts foram revisados na preparação, mas ainda precisam ser executados no Databricks. Use o Guia para discussão e os resultados reais para o relatório posterior.
+A Bronze é incremental; a Silver e Gold são reconstruídas integralmente. O exercício não implementa CDC, streaming, incrementalidade ponta a ponta, transação atômica entre tabelas ou controle de concorrência. As consultas e scripts foram executados no Databricks durante a aula. Consulte o relatório para evidências relatadas, correções e limitações.
 
 ## Referências oficiais
 
