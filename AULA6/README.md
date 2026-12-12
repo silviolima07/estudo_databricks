@@ -4,6 +4,7 @@
 **Pré-requisitos:** aulas 01–05. Continuação do cenário fictício da rede de laboratórios.
 
 ## Materiais
+- [Apresentação PowerPoint — 16 slides](Databricks_Aula_06.pptx)
 - [Roteiro de 16 slides com notas](Slides_Aula_06.md)
 - [Notebook importável no Databricks](Databricks_Aula_06_Lab.py)
 
